@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Plinko Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 700px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #535353;
+            margin-bottom: 10px;
+            text-align: center;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #757575;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #535353;
+            margin-bottom: 15px;
+            font-size: 24px;
+            border-bottom: 2px solid #535353;
+            padding-bottom: 5px;
+        }
+
+        p {
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .feature-item {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tech-badge {
+            background: #535353;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .back-button {
+            display: block;
+            width: 200px;
+            margin: 30px auto 0;
+            padding: 15px;
+            background: #535353;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #535353;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .mechanics-diagram {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .mechanics-diagram p {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎰 Plinko Game</h1>
+        <p class="subtitle">幸运弹球 - About</p>
+
+        <div class="section">
+            <h2>📜 游戏背景</h2>
+            <p><strong>Plinko</strong> 是一款经典的机会游戏，源自著名电视节目《Price is Right》。玩家将球从顶部投入，球在钉子之间随机弹跳，最终落入底部的不同槽位，每个槽位对应不同的倍数奖励。</p>
+            <p>本项目使用纯HTML、CSS和JavaScript技术，完整复刻了这个经典游戏，特别之处在于实现了真实的物理引擎，包括重力、碰撞检测和随机弹跳效果。</p>
+        </div>
+
+        <div class="section">
+            <h2>🎯 核心特性</h2>
+            <div class="features">
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <p>流畅物理引擎<br>Smooth Physics</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎵</div>
+                    <p>完整音效系统<br>Audio System</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎲</div>
+                    <p>三种难度等级<br>3 Risk Levels</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔄</div>
+                    <p>自动投球模式<br>Auto-Play Mode</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🛠️ 技术实现</h2>
+            <div class="tech-stack">
+                <span class="tech-badge">HTML5 Canvas</span>
+                <span class="tech-badge">Vanilla JavaScript</span>
+                <span class="tech-badge">Web Audio API</span>
+                <span class="tech-badge">Physics Engine</span>
+                <span class="tech-badge">CSS3 Animations</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎮 游戏机制</h2>
+            <div class="mechanics-diagram">
+                <p><strong>物理模拟：</strong>球受重力影响持续下落，与钉子碰撞时产生弹性反射</p>
+                <p><strong>随机弹跳：</strong>每次碰撞都会添加随机水平偏转，模拟真实物理效果</p>
+                <p><strong>倍数分布：</strong>中心槽位倍数低（0.5x），边缘槽位倍数高（可达25x）</p>
+                <p><strong>风险等级：</strong>钉子行数越多（8/12/16），结果越不确定</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📊 项目数据</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value">800+</div>
+                    <div class="stat-label">代码行数<br>Lines</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">1</div>
+                    <div class="stat-label">单文件<br>File</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">0</div>
+                    <div class="stat-label">依赖项<br>Dependencies</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💡 设计理念</h2>
+            <p><strong>真实物理</strong>：实现重力和碰撞的精确模拟</p>
+            <p><strong>极致简化</strong>：单文件实现，便于学习和修改</p>
+            <p><strong>性能优先</strong>：轻量级实现，秒级加载</p>
+            <p><strong>经典重现</strong>：保持原版游戏的核心体验</p>
+        </div>
+
+        <div class="section">
+            <h2>🙏 致谢</h2>
+            <p>感谢《Price is Right》节目创造的经典游戏</p>
+            <p>感谢开源社区的支持和贡献</p>
+        </div>
+
+        <a href="index.html" class="back-button">🔙 返回游戏<br>Back to Game</a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 统计数字动画
+            const statValues = document.querySelectorAll('.stat-value');
+            statValues.forEach(stat => {
+                const target = parseInt(stat.textContent);
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target + '+';
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current);
+                    }
+                }, 30);
+            });
+        });
+    </script>
+</body>
+</html>
